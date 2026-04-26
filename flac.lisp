@@ -29,6 +29,7 @@
                 "/opt/local/lib/libFLAC.dylib"))
   (:unix (:or "libFLAC.so.8"
               "/usr/lib/libFLAC.so"
+              "/usr/lib/x86_64-linux-gnu/libFLAC.so"
               "/usr/local/lib/libFLAC.so"))
   (t (:default "libFLAC")))
 
